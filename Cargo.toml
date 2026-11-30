@@ -1,0 +1,6 @@
+[workspace]
+members = ["src-tauri", "crates/material-core"]
+resolver = "2"
+default-members = ["crates/material-core"]
+[profile.release]
+lto = "thin"
